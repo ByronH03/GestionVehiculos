@@ -1,0 +1,56 @@
+<Window x:Class="GestionVehiculos.Wpf.Ventanas.VentanaPrincipal"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Gestión de Vehículos"
+        Width="1280" Height="800" MinWidth="900" MinHeight="600"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded" Closed="Window_Closed">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" Padding="4,2">
+            <MenuItem Header="_Archivo">
+                <MenuItem Header="_Cerrar sesión" Click="CerrarSesion_Click" />
+                <Separator />
+                <MenuItem Header="_Salir" Click="Salir_Click" />
+            </MenuItem>
+            <MenuItem Header="_Vehículos">
+                <MenuItem Header="_Listado (Master)" Click="AbrirVehiculos_Click" />
+                <MenuItem Header="_Nuevo vehículo (Detail)" Click="NuevoVehiculo_Click" />
+            </MenuItem>
+            <MenuItem Header="_Herramientas">
+                <MenuItem Header="_Configuración e importación" Click="AbrirConfiguracion_Click" />
+                <MenuItem Header="Consultas en lenguaje natural (_MCP)" Click="AbrirMcp_Click" />
+            </MenuItem>
+            <MenuItem Header="V_entana">
+                <MenuItem Header="_Cascada" Click="Cascada_Click" />
+                <MenuItem Header="_Mosaico" Click="Mosaico_Click" />
+                <Separator />
+                <MenuItem Header="Cerrar _todas" Click="CerrarTodas_Click" />
+            </MenuItem>
+        </Menu>
+
+        <ToolBar DockPanel.Dock="Top" ToolBarTray.IsLocked="True">
+            <Button Content="🚗 Vehículos" Click="AbrirVehiculos_Click" />
+            <Button Content="＋ Nuevo" Click="NuevoVehiculo_Click" />
+            <Separator />
+            <Button Content="⚙ Configuración" Click="AbrirConfiguracion_Click" />
+            <Button Content="💬 Consultas MCP" Click="AbrirMcp_Click" />
+        </ToolBar>
+
+        <StatusBar DockPanel.Dock="Bottom" Background="#F1F5F9">
+            <StatusBarItem x:Name="EstadoUsuario" />
+            <Separator />
+            <StatusBarItem x:Name="EstadoModo" />
+            <Separator />
+            <StatusBarItem x:Name="EstadoApi" />
+        </StatusBar>
+
+        <Canvas x:Name="Escritorio" ClipToBounds="True">
+            <Canvas.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#E2E8F0" Offset="0" />
+                    <GradientStop Color="#CBD5E1" Offset="1" />
+                </LinearGradientBrush>
+            </Canvas.Background>
+        </Canvas>
+    </DockPanel>
+</Window>

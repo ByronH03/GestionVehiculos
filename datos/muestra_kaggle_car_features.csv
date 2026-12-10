@@ -1,0 +1,42 @@
+Make,Model,Year,Engine Fuel Type,Engine HP,Engine Cylinders,Transmission Type,Driven_Wheels,Number of Doors,Market Category,Vehicle Size,Vehicle Style,highway MPG,city mpg,Popularity,MSRP
+Toyota,Corolla,2017,regular unleaded,132,4,AUTOMATIC,front wheel drive,4,N/A,Compact,Sedan,40,30,2031,18500
+Toyota,Camry,2016,regular unleaded,178,4,AUTOMATIC,front wheel drive,4,N/A,Midsize,Sedan,35,25,2031,23070
+Toyota,RAV4,2017,regular unleaded,176,4,AUTOMATIC,all wheel drive,4,Crossover,Compact,4dr SUV,30,23,2031,26350
+Toyota,Prius,2016,regular unleaded,121,4,AUTOMATIC,front wheel drive,4,Hybrid,Midsize,4dr Hatchback,50,54,2031,24200
+Toyota,Land Cruiser,2017,regular unleaded,381,8,AUTOMATIC,four wheel drive,4,N/A,Large,4dr SUV,18,13,2031,84325
+Honda,Civic,2017,regular unleaded,158,4,MANUAL,front wheel drive,4,N/A,Compact,Sedan,40,31,2202,18740
+Honda,Accord,2016,regular unleaded,185,4,AUTOMATIC,front wheel drive,2,N/A,Midsize,Coupe,34,26,2202,23300
+Honda,CR-V,2016,regular unleaded,185,4,AUTOMATIC,all wheel drive,4,Crossover,Compact,4dr SUV,31,25,2202,25645
+Ford,Focus,2017,regular unleaded,160,4,AUTOMATED_MANUAL,front wheel drive,4,Hatchback,Compact,4dr Hatchback,40,27,5657,18515
+Ford,Mustang,2017,premium unleaded (recommended),310,4,MANUAL,rear wheel drive,2,"Factory Tuner,Performance",Midsize,Convertible,32,22,5657,30395
+Ford,F-150,2016,flex-fuel (unleaded/E85),282,6,AUTOMATIC,four wheel drive,4,Flex Fuel,Large,Crew Cab Pickup,23,17,5657,39270
+Ford,Fiesta,2015,regular unleaded,120,4,MANUAL,front wheel drive,4,N/A,Compact,Sedan,36,27,5657,14455
+BMW,3 Series,2017,premium unleaded (required),180,4,AUTOMATIC,rear wheel drive,4,Luxury,Midsize,Sedan,35,23,3916,33450
+BMW,X5,2016,premium unleaded (required),300,6,AUTOMATIC,all wheel drive,4,"Crossover,Luxury",Midsize,4dr SUV,26,18,3916,55500
+BMW,M4,2017,premium unleaded (required),425,6,MANUAL,rear wheel drive,2,"Factory Tuner,Luxury,High-Performance",Compact,Coupe,26,17,3916,65700
+BMW,1 Series,2013,premium unleaded (required),230,6,MANUAL,rear wheel drive,2,"Luxury,Performance",Compact,Convertible,28,19,3916,41950
+Audi,A3,2017,premium unleaded (recommended),186,4,AUTOMATED_MANUAL,front wheel drive,4,Luxury,Compact,Sedan,35,26,3105,31200
+Audi,A4,2016,premium unleaded (recommended),220,4,AUTOMATIC,all wheel drive,4,Luxury,Midsize,Sedan,30,22,3105,38700
+Audi,Q5,2017,premium unleaded (recommended),220,4,AUTOMATIC,all wheel drive,4,"Crossover,Luxury",Midsize,4dr SUV,27,20,3105,40500
+Mercedes-Benz,C-Class,2016,premium unleaded (required),241,4,AUTOMATIC,rear wheel drive,4,Luxury,Midsize,Sedan,34,25,617,39875
+Mercedes-Benz,GLA-Class,2017,premium unleaded (required),208,4,AUTOMATED_MANUAL,front wheel drive,4,"Crossover,Luxury",Compact,4dr SUV,32,24,617,32850
+Volkswagen,Golf,2016,regular unleaded,170,4,MANUAL,front wheel drive,4,Hatchback,Compact,4dr Hatchback,37,25,873,19295
+Volkswagen,Passat,2017,regular unleaded,170,4,AUTOMATIC,front wheel drive,4,N/A,Midsize,Sedan,36,25,873,22440
+Volkswagen,Beetle,2015,regular unleaded,170,4,MANUAL,front wheel drive,2,Hatchback,Compact,2dr Hatchback,31,24,873,20195
+Nissan,Leaf,2017,electric,107,0,DIRECT_DRIVE,front wheel drive,4,Hatchback,Compact,4dr Hatchback,101,124,2009,30680
+Nissan,Altima,2016,regular unleaded,182,4,AUTOMATIC,front wheel drive,4,N/A,Midsize,Sedan,39,27,2009,22500
+Nissan,GT-R,2016,premium unleaded (required),545,6,AUTOMATED_MANUAL,all wheel drive,2,"Exotic,High-Performance",Compact,Coupe,22,16,2009,101770
+Hyundai,Elantra,2017,regular unleaded,147,4,AUTOMATIC,front wheel drive,4,N/A,Compact,Sedan,37,28,1439,17150
+Hyundai,Tucson,2016,regular unleaded,164,4,AUTOMATIC,front wheel drive,4,Crossover,Compact,4dr SUV,31,25,1439,22700
+Kia,Rio,2017,regular unleaded,138,4,MANUAL,front wheel drive,4,N/A,Compact,Sedan,37,27,1720,14165
+Kia,Sportage,2017,regular unleaded,181,4,AUTOMATIC,all wheel drive,4,Crossover,Compact,4dr SUV,28,22,1720,25300
+Chevrolet,Camaro,2017,premium unleaded (recommended),275,4,MANUAL,rear wheel drive,2,Performance,Midsize,Coupe,31,22,1385,25905
+Chevrolet,Spark,2016,regular unleaded,98,4,MANUAL,front wheel drive,4,Hatchback,Compact,4dr Hatchback,38,30,1385,12660
+Tesla,Model S,2016,electric,362,0,DIRECT_DRIVE,all wheel drive,4,"Exotic,Performance",Large,Sedan,100,97,1391,74500
+Porsche,911,2017,premium unleaded (required),370,6,MANUAL,rear wheel drive,2,"Luxury,High-Performance",Compact,Coupe,29,20,1715,89400
+Mazda,MX-5 Miata,2016,premium unleaded (recommended),155,4,MANUAL,rear wheel drive,2,Performance,Compact,Convertible,34,27,586,24915
+Mazda,CX-5,2017,regular unleaded,184,4,AUTOMATIC,front wheel drive,4,Crossover,Compact,4dr SUV,31,24,586,24045
+Land Rover,Range Rover Evoque,2016,premium unleaded (required),240,4,AUTOMATIC,all wheel drive,4,"Crossover,Luxury",Compact,4dr SUV,30,21,258,41475
+Volvo,XC90,2016,premium unleaded (required),316,4,AUTOMATIC,all wheel drive,4,"Crossover,Luxury",Midsize,4dr SUV,25,20,870,49800
+Fiat,500,2017,premium unleaded (recommended),101,4,MANUAL,front wheel drive,2,Hatchback,Compact,2dr Hatchback,38,31,819,14995
+Plymouth,Fila Incompleta,abc,regular unleaded,95,4,MANUAL,front wheel drive,2,N/A,Compact,Coupe,30,22,535,2000

@@ -1,0 +1,42 @@
+<UserControl x:Class="GestionVehiculos.Wpf.Vistas.VistaConsultaMcp"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="White">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top">
+            <TextBlock Text="Pregunta en lenguaje natural" FontSize="18" FontWeight="SemiBold" />
+            <TextBlock Text="Primero se intenta con reglas; si no encajan, responde el LLM (según la configuración de la API)."
+                       Foreground="{StaticResource ColorTextoSuave}" TextWrapping="Wrap" Margin="0,2,0,8" />
+
+            <DockPanel>
+                <Button x:Name="BotonPreguntar" DockPanel.Dock="Right" Content="Preguntar"
+                        Style="{StaticResource BotonPrimario}" Click="Preguntar_Click" />
+                <TextBox x:Name="TextoPregunta" Margin="0,4,4,4" VerticalContentAlignment="Center" KeyDown="TextoPregunta_KeyDown" />
+            </DockPanel>
+
+            <TextBlock Text="Ejemplos (haz clic para probarlos):" Foreground="{StaticResource ColorTextoSuave}" FontSize="11" />
+            <WrapPanel x:Name="PanelEjemplos" Margin="0,2,0,6" />
+
+            <ProgressBar x:Name="Progreso" Height="3" IsIndeterminate="True" Visibility="Collapsed" />
+
+            <Border Background="#F1F5F9" CornerRadius="6" Padding="12" Margin="0,6,0,8">
+                <StackPanel>
+                    <TextBlock x:Name="TextoEnrutado" Foreground="#0369A1" FontSize="12" TextWrapping="Wrap" />
+                    <TextBlock x:Name="TextoRespuesta" FontSize="14" TextWrapping="Wrap" Margin="0,4,0,0"
+                               Text="Escribe una pregunta y pulsa Preguntar." />
+                </StackPanel>
+            </Border>
+        </StackPanel>
+
+        <DataGrid x:Name="Tabla">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60" />
+                <DataGridTextColumn Header="MARCA" Binding="{Binding Marca}" Width="*" />
+                <DataGridTextColumn Header="MODELO" Binding="{Binding Modelo}" Width="1.6*" />
+                <DataGridTextColumn Header="AÑO" Binding="{Binding Ano}" Width="60" />
+                <DataGridTextColumn Header="PRECIO" Binding="{Binding Precio, StringFormat={}{0:N2} €}" Width="120" />
+                <DataGridTemplateColumn Header="ESTADO" Width="100" CellTemplate="{StaticResource PlantillaEstado}" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

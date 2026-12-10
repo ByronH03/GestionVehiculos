@@ -1,0 +1,36 @@
+<UserControl x:Class="GestionVehiculos.Wpf.Mdi.VentanaHijaMdi"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             MinWidth="320" MinHeight="200">
+    <Border Background="White" BorderBrush="#334155" BorderThickness="1" CornerRadius="6">
+        <Border.Effect>
+            <DropShadowEffect BlurRadius="12" ShadowDepth="2" Opacity="0.25" />
+        </Border.Effect>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="32" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Border x:Name="BarraTitulo" Background="{StaticResource ColorOscuro}" CornerRadius="5,5,0,0"
+                    MouseLeftButtonDown="BarraTitulo_MouseLeftButtonDown"
+                    MouseMove="BarraTitulo_MouseMove"
+                    MouseLeftButtonUp="BarraTitulo_MouseLeftButtonUp">
+                <DockPanel>
+                    <Button DockPanel.Dock="Right" Content="✕" ToolTip="Cerrar"
+                            Style="{StaticResource BotonTitulo}" Click="Cerrar_Click" />
+                    <Button DockPanel.Dock="Right" Content="▢" ToolTip="Maximizar / restaurar"
+                            Style="{StaticResource BotonTitulo}" Click="Maximizar_Click" />
+                    <TextBlock x:Name="TextoTitulo" Foreground="White" FontWeight="SemiBold"
+                               VerticalAlignment="Center" Margin="12,0" TextTrimming="CharacterEllipsis" />
+                </DockPanel>
+            </Border>
+
+            <ContentPresenter x:Name="PresentadorContenido" Grid.Row="1" Margin="1,0,1,1" />
+
+            <Thumb Grid.Row="1" Width="14" Height="14" Cursor="SizeNWSE" Opacity="0.4"
+                   HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                   DragDelta="Redimensionar_DragDelta" />
+        </Grid>
+    </Border>
+</UserControl>

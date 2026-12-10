@@ -1,0 +1,64 @@
+<UserControl x:Class="GestionVehiculos.Wpf.Vistas.VistaMaestroVehiculos"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="White">
+    <DockPanel Margin="14">
+        <Grid DockPanel.Dock="Top" Margin="0,0,0,6">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="170" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <TextBox x:Name="TextoBusqueda" Margin="0,4,8,4" VerticalContentAlignment="Center"
+                     ToolTip="Buscar por marca, modelo o descripción (Intro para buscar)"
+                     KeyDown="TextoBusqueda_KeyDown" />
+            <ComboBox x:Name="ComboEstado" Grid.Column="1" Margin="0,4,8,4" SelectionChanged="ComboEstado_SelectionChanged" />
+            <Button Grid.Column="2" Content="Buscar" Click="Buscar_Click" />
+            <Button Grid.Column="3" Content="+ Nuevo" Style="{StaticResource BotonPrimario}" Click="Nuevo_Click" />
+        </Grid>
+
+        <Grid DockPanel.Dock="Bottom" Margin="0,8,0,0">
+            <Button x:Name="BotonAnterior" Content="‹ Anterior" HorizontalAlignment="Left" Click="Anterior_Click" />
+            <TextBlock x:Name="TextoPagina" HorizontalAlignment="Center" VerticalAlignment="Center"
+                       Foreground="{StaticResource ColorTextoSuave}" />
+            <Button x:Name="BotonSiguiente" Content="Siguiente ›" HorizontalAlignment="Right" Click="Siguiente_Click" />
+        </Grid>
+
+        <Grid DockPanel.Dock="Top" Margin="0,0,0,4">
+            <TextBlock Text="VEHÍCULOS" FontWeight="SemiBold" />
+            <TextBlock x:Name="TextoTotal" HorizontalAlignment="Right" Foreground="{StaticResource ColorTextoSuave}" />
+        </Grid>
+
+        <ProgressBar x:Name="Progreso" DockPanel.Dock="Top" Height="3" IsIndeterminate="True" Visibility="Collapsed" />
+
+        <DataGrid x:Name="Tabla" MouseDoubleClick="Tabla_MouseDoubleClick">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60" />
+                <DataGridTextColumn Header="MARCA" Binding="{Binding Marca}" Width="*" />
+                <DataGridTextColumn Header="MODELO" Binding="{Binding Modelo}" Width="1.6*" />
+                <DataGridTextColumn Header="AÑO" Binding="{Binding Ano}" Width="60" />
+                <DataGridTextColumn Header="PRECIO" Binding="{Binding Precio, StringFormat={}{0:N2} €}" Width="120">
+                    <DataGridTextColumn.ElementStyle>
+                        <Style TargetType="TextBlock">
+                            <Setter Property="HorizontalAlignment" Value="Right" />
+                            <Setter Property="Margin" Value="0,0,8,0" />
+                        </Style>
+                    </DataGridTextColumn.ElementStyle>
+                </DataGridTextColumn>
+                <DataGridTemplateColumn Header="ESTADO" Width="100" CellTemplate="{StaticResource PlantillaEstado}" />
+                <DataGridTemplateColumn Header="ACCIONES" Width="150">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                <Button Content="Editar" Tag="{Binding}" Style="{StaticResource BotonFila}" Click="EditarFila_Click" />
+                                <Button Content="Eliminar" Tag="{Binding}" Style="{StaticResource BotonFila}"
+                                        Foreground="{StaticResource ColorPeligro}" Click="EliminarFila_Click" />
+                            </StackPanel>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

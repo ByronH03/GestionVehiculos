@@ -1,0 +1,48 @@
+### Pruebas rápidas de la API desde Visual Studio
+### (abre este archivo y pulsa "Enviar solicitud" encima de cada petición)
+### Antes: crea un usuario con  dotnet run --project GestionVehiculos.Api -- crear-usuario admin
+
+@url = http://localhost:5191
+@usuario = admin
+# La contraseña NO se escribe aquí: se lee de la variable de entorno GV_CLAVE
+# (créala en Windows y reinicia Visual Studio).
+@clave = {{$processEnv GV_CLAVE}}
+
+### 1. Login → copia el "token" de la respuesta en la variable de abajo
+# @name login
+POST {{url}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "{{usuario}}", "clave": "{{clave}}" }
+
+###
+@token = {{login.response.body.$.token}}
+
+### 2. Listar vehículos (página 1)
+GET {{url}}/api/vehiculos?pagina=1&tamanoPagina=10
+Authorization: Bearer {{token}}
+
+### 3. Filtrar: Toyota de menos de 30.000 €
+GET {{url}}/api/vehiculos?marca=Toyota&precioMaximo=30000
+Authorization: Bearer {{token}}
+
+### 4. Crear
+POST {{url}}/api/vehiculos
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "marca": "Seat", "modelo": "León", "ano": 2021, "precio": 18990, "estado": "Disponible", "descripcion": "1.5 TSI, 150 CV" }
+
+### 5. Configuración actual
+GET {{url}}/api/configuracion
+Authorization: Bearer {{token}}
+
+### 6. Consulta en lenguaje natural (MCP)
+POST {{url}}/api/mcp/consulta
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "pregunta": "¿Cuántos Toyota hay de menos de 30.000 euros?" }
+
+### 7. Sin token → 401
+GET {{url}}/api/vehiculos

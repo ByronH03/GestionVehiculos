@@ -1,0 +1,31 @@
+<Window x:Class="GestionVehiculos.Wpf.Ventanas.VentanaLogin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Iniciar sesión · Gestión de Vehículos"
+        Width="420" SizeToContent="Height"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize"
+        Background="White">
+    <StackPanel Margin="28">
+        <TextBlock Text="Gestión de Vehículos" FontSize="22" FontWeight="SemiBold"
+                   Foreground="{StaticResource ColorOscuro}" />
+        <TextBlock Text="Inicia sesión para obtener tu token de acceso (JWT)."
+                   Foreground="{StaticResource ColorTextoSuave}" Margin="0,4,0,20" TextWrapping="Wrap" />
+
+        <Label Content="Usuario" />
+        <TextBox x:Name="TextoUsuario" />
+
+        <Label Content="Contraseña" />
+        <PasswordBox x:Name="TextoClave" />
+
+        <TextBlock x:Name="TextoError" Foreground="{StaticResource ColorPeligro}" TextWrapping="Wrap" Margin="0,0,0,8" />
+        <ProgressBar x:Name="Progreso" Height="4" IsIndeterminate="True" Visibility="Collapsed" Margin="0,0,0,8" />
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Content="Salir" IsCancel="True" Click="Salir_Click" />
+            <Button x:Name="BotonEntrar" Content="Entrar" IsDefault="True"
+                    Style="{StaticResource BotonPrimario}" Click="Entrar_Click" />
+        </StackPanel>
+
+        <TextBlock x:Name="TextoApi" Foreground="#94A3B8" FontSize="11" Margin="0,16,0,0" />
+    </StackPanel>
+</Window>

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="GestionVehiculos.Api/GestionVehiculos.Api.csproj" />
+  <Project Path="GestionVehiculos.Cliente/GestionVehiculos.Cliente.csproj" />
+  <Project Path="GestionVehiculos.Consola/GestionVehiculos.Consola.csproj" />
+  <Project Path="GestionVehiculos.Dominio/GestionVehiculos.Dominio.csproj" />
+  <Project Path="GestionVehiculos.Mcp/GestionVehiculos.Mcp.csproj" />
+  <Project Path="GestionVehiculos.Persistencia/GestionVehiculos.Persistencia.csproj" />
+  <Project Path="GestionVehiculos.Tests/GestionVehiculos.Tests.csproj" />
+  <Project Path="GestionVehiculos.Wpf/GestionVehiculos.Wpf.csproj" />
+</Solution>

@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GestionVehiculos.Dominio\GestionVehiculos.Dominio.csproj" />
+    <ProjectReference Include="..\GestionVehiculos.Persistencia\GestionVehiculos.Persistencia.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- El servidor MCP usa el mismo framework compartido que la API (ASP.NET Core), que ya incluye
+         Hosting, Logging y Configuration. Así puede ejecutarse desde la carpeta de la API
+         (la API lo arranca como proceso hijo) y dentro de la imagen Docker de ASP.NET. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="ModelContextProtocol" Version="2.4.0" />
+  </ItemGroup>
+
+</Project>
